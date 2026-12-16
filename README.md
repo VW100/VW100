@@ -8,7 +8,7 @@ I'm open to internships, full-time roles and open-source collaboration. The best
 
 | Project | What it is | Built with |
 |---|---|---|
-| [LLM serving engine](https://github.com/VW100/pagedllm) | Serves Qwen2.5 14.7 times faster than Hugging Face with fixed batches, using a paged cache, continuous batching and my own CUDA attention kernel | Python, PyTorch, CUDA |
+| [LLM serving engine](https://github.com/VW100/pagedllm) | Serves Qwen2.5 15 times faster than Hugging Face with fixed batches, using a paged cache, continuous batching, speculative decoding and my own CUDA attention kernel | Python, PyTorch, CUDA |
 | [Diffusion Policy, reproduced](https://github.com/VW100/pusht-diffusion) | A robot learns to push a block into place from 206 human demonstrations. Reproduces the paper's result from scratch | Python, PyTorch |
 | [Co-evolutionary multi-agent RL](https://github.com/VW100/co-evolutionary-rl-marl) | Honours research on how training against past opponents changes competitive learning, tested over 27 runs | Python, PyTorch, PettingZoo |
 | [AI health assistant](https://github.com/VW100/ekincare-ai-health-assistant) | Explains lab reports using clinical guidelines, with streaming chat and trend forecasts | Rails, React, TypeScript, Gemini |
