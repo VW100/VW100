@@ -9,7 +9,7 @@ I'm open to internships, full-time roles and open-source collaboration. The best
 | Project | What it is | Built with |
 |---|---|---|
 | [Co-evolutionary multi-agent RL](https://github.com/VW100/co-evolutionary-rl-marl) | Honours research on how training against past opponents changes competitive learning, tested over 27 runs | Python, PyTorch, PettingZoo |
-| [4-bit multiplier, RTL to GDSII](https://github.com/jainilbavishi24/DVD_A1_LUVW) | A team project that takes a multiplier from Verilog to a finished SKY130 chip layout | Verilog, Yosys, OpenSTA, LibreLane |
+| [4-bit multiplier, RTL to GDSII](https://github.com/VW100/sky130-array-multiplier) | A team project that takes a multiplier from Verilog to a finished SKY130 chip layout | Verilog, Yosys, OpenSTA, LibreLane |
 | [AI health assistant](https://github.com/VW100/ekincare-ai-health-assistant) | Explains lab reports using clinical guidelines, with streaming chat and trend forecasts | Rails, React, TypeScript, Gemini |
 | [Rust shell](https://github.com/VW100/Rust-Shell) | A Unix shell with pipelines, redirection, tab completion and history | Rust |
 | [Powered glider UAV](https://github.com/VW100/powered-glider-uav) | A team project designing a 2 m electric glider, from airfoil choice to flight-test plan | Python, AeroSandbox, XFLR5 |
