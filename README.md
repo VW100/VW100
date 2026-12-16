@@ -8,6 +8,7 @@ I'm open to internships, full-time roles and open-source collaboration. The best
 
 | Project | What it is | Built with |
 |---|---|---|
+| [Diffusion Policy, reproduced](https://github.com/VW100/pusht-diffusion) | A robot learns to push a block into place from 206 human demonstrations. Reproduces the paper's result from scratch | Python, PyTorch |
 | [Co-evolutionary multi-agent RL](https://github.com/VW100/co-evolutionary-rl-marl) | Honours research on how training against past opponents changes competitive learning, tested over 27 runs | Python, PyTorch, PettingZoo |
 | [AI health assistant](https://github.com/VW100/ekincare-ai-health-assistant) | Explains lab reports using clinical guidelines, with streaming chat and trend forecasts | Rails, React, TypeScript, Gemini |
 | [Rust shell](https://github.com/VW100/Rust-Shell) | A Unix shell with pipelines, redirection, tab completion and history | Rust |
